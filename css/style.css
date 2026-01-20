@@ -275,7 +275,45 @@ h1 {
     color: var(--text-primary);
 }
 
-/* Deploy */
+/* Socratic Question Style */
+.socratic-container {
+    margin: 3rem 0;
+    border-left: 2px solid var(--accent);
+    padding-left: 2rem;
+}
+
+.socratic-question {
+    margin-bottom: 2rem;
+}
+
+.question-number {
+    display: inline-block;
+    background: var(--accent);
+    color: #000;
+    font-weight: bold;
+    padding: 0.2rem 0.8rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.question-text {
+    font-size: 1.3rem;
+    color: var(--text-primary);
+    font-style: italic;
+    margin-bottom: 1rem;
+    font-family: var(--font-display);
+}
+
+.socratic-answer {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.socratic-answer p {
+    margin-bottom: 0.8rem;
+}
 .deploy-options {
     display: grid;
     gap: 2rem;

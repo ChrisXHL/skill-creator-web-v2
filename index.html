@@ -8,14 +8,13 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet>
 </head>
 <body>
     <div class="noise-overlay"></div>
     <div class="scanline"></div>
 
     <div class="layout-grid">
-        <!-- Sidebar Navigation -->
         <nav class="sidebar">
             <div class="brand">
                 <div class="brand-logo">SC_PROTO_v1</div>
@@ -25,10 +24,10 @@
             </div>
             
             <ul class="nav-links">
-                <li><a href="#intro" class="active">01_CONCEPT</a></li>
-                <li><a href="#anatomy">02_STRUCTURE</a></li>
-                <li><a href="#process">03_PROCESS</a></li>
-                <li><a href="#deploy">04_DEPLOY</a></li>
+                <li><a href="#question-1" class="active">01_DEFINITION</a></li>
+                <li><a href="#question-2">02_STRUCTURE</a></li>
+                <li><a href="#question-3">03_WORKFLOW</a></li>
+                <li><a href="#action">04_ACTION</a></li>
             </ul>
 
             <div class="meta-info">
@@ -37,38 +36,58 @@
             </div>
         </nav>
 
-        <!-- Main Content -->
         <main class="content-area">
             
-            <!-- Hero Section -->
             <header id="intro" class="section hero">
                 <div class="hero-content">
                     <span class="label">INTELLIGENCE_EXTENSION_MODULE</span>
                     <h1 class="glitch-text" data-text="SKILL CREATOR">SKILL CREATOR</h1>
-                    <p class="subtitle">由浅入深构建 AI 代理能力的标准化协议</p>
+                    <p class="subtitle">通过提问，探索 AI 能力的本质</p>
                     
                     <div class="card-grid">
                         <div class="feature-card">
-                            <span class="icon">⚡</span>
-                            <h3>不仅仅是 Prompt</h3>
-                            <p>技能是包含逻辑、工具和资源的完整能力包。</p>
+                            <span class="icon">❓</span>
+                            <h3>苏格拉底式教学</h3>
+                            <p>不直接给答案，而是通过提问引导思考。</p>
                         </div>
                         <div class="feature-card">
                             <span class="icon">🧩</span>
-                            <h3>模块化设计</h3>
-                            <p>即插即用的专业知识，像软件库一样管理 AI 能力。</p>
+                            <h3>模块化知识</h3>
+                            <p>像搭积木一样构建 AI 的专业能力。</p>
                         </div>
                     </div>
                 </div>
             </header>
 
-            <!-- Anatomy Section -->
-            <section id="anatomy" class="section">
+            <section id="question-1" class="section">
                 <div class="section-header">
-                    <h2>02 // 结构剖析</h2>
+                    <h2>01 // 什么是 Skill？</h2>
                     <div class="line"></div>
                 </div>
                 
+                <div class="socratic-container">
+                    <div class="socratic-question">
+                        <div class="question-number">Q1</div>
+                        <div class="question-content">
+                            <p class="question-text">"如果让你教一个新员工完成一项复杂任务，你会给他什么？"</p>
+                        </div>
+                    </div>
+                    
+                    <div class="socratic-answer">
+                        <p>是简单的指令？还是包含流程、工具和示例的完整手册？</p>
+                        <p>Skill 的本质，就是 <strong>专业知识的封装</strong>。</p>
+                        <p>它不仅仅是 Prompt——那是零散的指令。</p>
+                        <p>Skill 是 <strong>工作流 (Workflow)</strong> + <strong>工具 (Tools)</strong> + <strong>知识库 (Knowledge)</strong> 的组合体。</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="question-2" class="section">
+                <div class="section-header">
+                    <h2>02 // Skill 的结构是什么？</h2>
+                    <div class="line"></div>
+                </div>
+
                 <div class="blueprint-container">
                     <div class="file-tree">
                         <div class="tree-item folder root">skill-name/</div>
@@ -96,12 +115,24 @@
                         </div>
                     </div>
                 </div>
+
+                <div class="socratic-container" style="margin-top: 3rem;">
+                    <div class="socratic-question">
+                        <div class="question-number">Q2</div>
+                        <div class="question-content">
+                            <p class="question-text">"为什么需要渐进式披露？直接给全部信息不行吗？"</p>
+                        </div>
+                    </div>
+                    <div class="socratic-answer">
+                        <p>因为 <strong>认知负荷</strong>。一次加载过多，AI 也会"迷失"。</p>
+                        <p>渐进式披露让 AI 在需要时获取知识，保持上下文简洁。</p>
+                    </div>
+                </div>
             </section>
 
-            <!-- Process Section -->
-            <section id="process" class="section">
+            <section id="question-3" class="section">
                 <div class="section-header">
-                    <h2>03 // 构建流程</h2>
+                    <h2>03 // 如何创建一个 Skill？</h2>
                     <div class="line"></div>
                 </div>
 
@@ -109,37 +140,39 @@
                     <div class="timeline-item">
                         <div class="timeline-marker">01</div>
                         <div class="timeline-content">
-                            <h3>UNDERSTAND // 理解场景</h3>
-                            <p>基于真实对话案例。分析用户意图、触发条件和预期结果。</p>
+                            <h3>理解场景 (Understand)</h3>
+                            <p class="question-text">"用户会怎么说？他想要什么结果？"</p>
+                            <p>收集真实对话案例，不要凭空想象。</p>
                         </div>
                     </div>
                     <div class="timeline-item">
                         <div class="timeline-marker">02</div>
                         <div class="timeline-content">
-                            <h3>PLAN // 规划资源</h3>
-                            <p>提取可重用组件。如果每次都需要写相同的代码，请将其做成 Script 或 Template。</p>
+                            <h3>规划资源 (Plan Resources)</h3>
+                            <p class="question-text">"哪些部分是重复的？"</p>
+                            <p>把重复代码变成 Script，把固定模板变成 Asset。</p>
                         </div>
                     </div>
                     <div class="timeline-item">
                         <div class="timeline-marker">03</div>
                         <div class="timeline-content">
-                            <h3>IMPLEMENT // 初始化与编写</h3>
-                            <p>编写 SKILL.md。使用祈使句。引用资源。保持客观。</p>
-                            <code>scripts/init_skill.py my-skill</code>
+                            <h3>编写 SKILL.md (Implement)</h3>
+                            <p class="question-text">"怎么写，AI 才能看懂？"</p>
+                            <p>使用祈使句。引用资源。保持客观。</p>
                         </div>
                     </div>
                     <div class="timeline-item">
                         <div class="timeline-marker">04</div>
                         <div class="timeline-content">
-                            <h3>PACKAGE // 打包发布</h3>
-                            <p>验证格式，打包分发。</p>
+                            <h3>打包发布 (Package)</h3>
+                            <p class="question-text">"怎么确保它能工作？"</p>
+                            <p>运行验证脚本，打包成分发格式。</p>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- Deploy Section -->
-            <section id="deploy" class="section">
+            <section id="action" class="section">
                 <div class="section-header">
                     <h2>04 // 立即上线</h2>
                     <div class="line"></div>
@@ -148,24 +181,22 @@
                 <div class="deploy-options">
                     <div class="deploy-card highlight">
                         <div class="card-badge">RECOMMENDED</div>
-                        <h3>Netlify / Vercel</h3>
-                        <p>将当前文件夹拖入即可上线。</p>
+                        <h3>Netlify / Vercel / GitHub Pages</h3>
+                        <p>一键部署静态网页。</p>
                         <ul class="check-list">
                             <li>✅ 免费 HTTPS</li>
                             <li>✅ 全球 CDN</li>
-                            <li>✅ 自动化构建</li>
+                            <li>✅ 即时上线</li>
                         </ul>
                         <div class="code-block">
-                            npx netlify deploy --prod
+                            git push origin main
                         </div>
                     </div>
 
                     <div class="deploy-card">
-                        <h3>GitHub Pages</h3>
-                        <p>推送到 GitHub 仓库。</p>
-                        <div class="code-block">
-                            git push origin main
-                        </div>
+                        <h3>思考题</h3>
+                        <p class="question-text">"你最想给 AI 赋予什么专业能力？"</p>
+                        <p>答案，也许就是你的下一个 Skill。</p>
                     </div>
                 </div>
             </section>
@@ -180,7 +211,6 @@
     </div>
 
     <script>
-        // Smooth scroll for nav links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -190,7 +220,6 @@
             });
         });
 
-        // Intersection Observer for fade-in animations
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
