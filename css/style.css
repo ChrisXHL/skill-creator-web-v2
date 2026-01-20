@@ -314,6 +314,239 @@ h1 {
 .socratic-answer p {
     margin-bottom: 0.8rem;
 }
+
+/* Code Comparison */
+.code-comparison {
+    margin-top: 2rem;
+    background: #000;
+    border: 1px solid var(--border-color);
+}
+
+.code-block-header {
+    background: #1a1a1a;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.code-block {
+    background: #000;
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--accent);
+    white-space: pre-wrap;
+    overflow-x: auto;
+}
+
+.code-block:last-child {
+    border-bottom: none;
+}
+
+/* Progressive Disclosure Demo */
+.progressive-demo {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.progressive-level {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(0, 240, 255, 0.02);
+    border: 1px solid var(--border-color);
+}
+
+.level-badge {
+    background: var(--accent);
+    color: #000;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.7rem;
+    font-weight: bold;
+    font-family: var(--font-mono);
+    flex-shrink: 0;
+}
+
+.level-content h4 {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.level-content pre {
+    background: #000;
+    padding: 0.8rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--accent);
+    overflow-x: auto;
+}
+
+.level-content p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+/* Imperative vs Declarative Demo */
+.imperative-demo {
+    margin-top: 1rem;
+    display: grid;
+    gap: 1rem;
+}
+
+.demo-bad, .demo-good {
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+}
+
+.demo-bad {
+    border-color: #ff4444;
+    background: rgba(255, 68, 68, 0.05);
+}
+
+.demo-good {
+    border-color: var(--accent);
+    background: rgba(0, 240, 255, 0.05);
+}
+
+.demo-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    font-family: var(--font-mono);
+}
+
+.demo-bad .demo-label { color: #ff4444; }
+.demo-good .demo-label { color: var(--accent); }
+
+.demo-bad pre, .demo-good pre {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    white-space: pre-wrap;
+    margin: 0;
+}
+
+/* Code Comparison */
+.code-comparison {
+    margin-top: 2rem;
+    background: #000;
+    border: 1px solid var(--border-color);
+}
+
+.code-block-header {
+    background: #1a1a1a;
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.code-block {
+    background: #000;
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    color: var(--accent);
+    white-space: pre-wrap;
+}
+
+.code-block:last-child {
+    border-bottom: none;
+}
+
+/* Progressive Disclosure Demo */
+.progressive-demo {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.progressive-level {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(0, 240, 255, 0.02);
+    border: 1px solid var(--border-color);
+}
+
+.level-badge {
+    background: var(--accent);
+    color: #000;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.7rem;
+    font-weight: bold;
+    font-family: var(--font-mono);
+    flex-shrink: 0;
+}
+
+.level-content h4 {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.level-content pre {
+    background: #000;
+    padding: 0.8rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--accent);
+    overflow-x: auto;
+}
+
+.level-content p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+/* Imperative Demo */
+.imperative-demo {
+    margin-top: 1rem;
+    display: grid;
+    gap: 1rem;
+}
+
+.demo-bad, .demo-good {
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+}
+
+.demo-bad {
+    border-color: #ff4444;
+    background: rgba(255, 68, 68, 0.05);
+}
+
+.demo-good {
+    border-color: var(--accent);
+    background: rgba(0, 240, 255, 0.05);
+}
+
+.demo-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    font-family: var(--font-mono);
+}
+
+.demo-bad .demo-label { color: #ff4444; }
+.demo-good .demo-label { color: var(--accent); }
+
+.demo-bad p, .demo-good p {
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+}
 .deploy-options {
     display: grid;
     gap: 2rem;

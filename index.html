@@ -80,6 +80,22 @@
                         <p>Skill 是 <strong>工作流 (Workflow)</strong> + <strong>工具 (Tools)</strong> + <strong>知识库 (Knowledge)</strong> 的组合体。</p>
                     </div>
                 </div>
+
+                <div class="code-comparison">
+                    <div class="code-block-header">❌ Prompt（零散的指令）</div>
+                    <pre class="code-block">"旋转这个 PDF 90 度并保存"</pre>
+                    
+                    <div class="code-block-header">✅ Skill（完整的知识包）</div>
+                    <pre class="code-block">---
+name: pdf-rotator
+description: 当用户要求旋转 PDF 页面时使用此技能
+---
+
+当用户要求旋转 PDF 时：
+1. 调用 scripts/rotate_pdf.py
+2. 传递参数：input, output, degrees
+3. 参考文献档 references/pdf_rotation.md 了解限制</pre>
+                </div>
             </section>
 
             <section id="question-2" class="section">
@@ -128,6 +144,35 @@
                         <p>渐进式披露让 AI 在需要时获取知识，保持上下文简洁。</p>
                     </div>
                 </div>
+
+                <div class="progressive-demo">
+                    <div class="progressive-level">
+                        <div class="level-badge">LEVEL 1 (~100词)</div>
+                        <div class="level-content">
+                            <h4>元数据：始终在上下文中</h4>
+                            <pre>---
+name: skill-creator
+description: 创建有效技能的指南...
+---</pre>
+                        </div>
+                    </div>
+                    <div class="progressive-level">
+                        <div class="level-badge">LEVEL 2 (<5k词)</div>
+                        <div class="level-content">
+                            <h4>SKILL.md 主体：技能触发时加载</h4>
+                            <p>"当用户要求创建技能时：<br>
+                            1. 遵循六步流程<br>
+                            2. 使用 scripts/init_skill.py 初始化"</p>
+                        </div>
+                    </div>
+                    <div class="progressive-level">
+                        <div class="level-badge">LEVEL 3 (无限)</div>
+                        <div class="level-content">
+                            <h4>捆绑资源：按需加载</h4>
+                            <p>scripts/rotate_pdf.py | references/finance.md | assets/logo.png</p>
+                        </div>
+                    </div>
+                </div>
             </section>
 
             <section id="question-3" class="section">
@@ -158,16 +203,43 @@
                         <div class="timeline-content">
                             <h3>编写 SKILL.md (Implement)</h3>
                             <p class="question-text">"怎么写，AI 才能看懂？"</p>
-                            <p>使用祈使句。引用资源。保持客观。</p>
+                            
+                            <div class="imperative-demo">
+                                <div class="demo-bad">
+                                    <span class="demo-label">❌ 错误：祈使句缺失</span>
+                                    <p>"这个技能用于处理 PDF，你需要先旋转它然后保存"</p>
+                                </div>
+                                <div class="demo-good">
+                                    <span class="demo-label">✅ 正确：使用祈使句</span>
+                                    <p>"当用户要求旋转 PDF 时：<br>
+                                    1. 调用 scripts/rotate_pdf.py<br>
+                                    2. 传递参数：input, output, degrees"</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                     <div class="timeline-item">
-                        <div class="timeline-marker">04</div>
+                        <div class="timeline-marker">03</div>
                         <div class="timeline-content">
-                            <h3>打包发布 (Package)</h3>
-                            <p class="question-text">"怎么确保它能工作？"</p>
-                            <p>运行验证脚本，打包成分发格式。</p>
+                            <h3>编写 SKILL.md (Implement)</h3>
+                            <p class="question-text">"怎么写，AI 才能看懂？"</p>
+                            
+                            <div class="imperative-demo">
+                                <div class="demo-bad">
+                                    <span class="demo-label">❌ 错误：使用陈述句</span>
+                                    <pre>"这个技能用于处理 PDF，你需要先旋转它然后保存。
+                                        你应该使用 rotate_pdf.py 脚本来完成这个任务。"</pre>
+                                </div>
+                                <div class="demo-good">
+                                    <span class="demo-label">✅ 正确：使用祈使句</span>
+                                    <pre>"当用户要求旋转 PDF 时：
+1. 调用 scripts/rotate_pdf.py
+2. 传递参数：input, output, degrees=90
+3. 保存到 output/ 目录"</pre>
+                                </div>
+                            </div>
                         </div>
+                    </div>
                     </div>
                 </div>
             </section>
