@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+  command = "echo 'Site deployed!'"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

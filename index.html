@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Creator Protocol // 技能构建协议</title>
+    <meta name="description" content="AI Agent 技能构建的标准化协议与指南">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="scanline"></div>
+
+    <div class="layout-grid">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="brand">
+                <div class="brand-logo">SC_PROTO_v1</div>
+                <div class="status-indicator">
+                    <span class="dot"></span> SYSTEM_ONLINE
+                </div>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#intro" class="active">01_CONCEPT</a></li>
+                <li><a href="#anatomy">02_STRUCTURE</a></li>
+                <li><a href="#process">03_PROCESS</a></li>
+                <li><a href="#deploy">04_DEPLOY</a></li>
+            </ul>
+
+            <div class="meta-info">
+                <p>BUILD: 2024.05.20</p>
+                <p>TYPE: DOC_SITE</p>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="content-area">
+            
+            <!-- Hero Section -->
+            <header id="intro" class="section hero">
+                <div class="hero-content">
+                    <span class="label">INTELLIGENCE_EXTENSION_MODULE</span>
+                    <h1 class="glitch-text" data-text="SKILL CREATOR">SKILL CREATOR</h1>
+                    <p class="subtitle">由浅入深构建 AI 代理能力的标准化协议</p>
+                    
+                    <div class="card-grid">
+                        <div class="feature-card">
+                            <span class="icon">⚡</span>
+                            <h3>不仅仅是 Prompt</h3>
+                            <p>技能是包含逻辑、工具和资源的完整能力包。</p>
+                        </div>
+                        <div class="feature-card">
+                            <span class="icon">🧩</span>
+                            <h3>模块化设计</h3>
+                            <p>即插即用的专业知识，像软件库一样管理 AI 能力。</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Anatomy Section -->
+            <section id="anatomy" class="section">
+                <div class="section-header">
+                    <h2>02 // 结构剖析</h2>
+                    <div class="line"></div>
+                </div>
+                
+                <div class="blueprint-container">
+                    <div class="file-tree">
+                        <div class="tree-item folder root">skill-name/</div>
+                        <div class="tree-line">
+                            <span class="tree-item file main">SKILL.md</span>
+                            <span class="annotation">核心大脑：元数据 + 指令</span>
+                        </div>
+                        <div class="tree-line">
+                            <span class="tree-item folder">scripts/</span>
+                            <span class="annotation">执行脚本 (Python/Bash)</span>
+                        </div>
+                        <div class="tree-line">
+                            <span class="tree-item folder">references/</span>
+                            <span class="annotation">知识库 (API, 文档)</span>
+                        </div>
+                        <div class="tree-line">
+                            <span class="tree-item folder">assets/</span>
+                            <span class="annotation">静态资源 (模板, 图片)</span>
+                        </div>
+                    </div>
+                    <div class="blueprint-details">
+                        <div class="detail-box">
+                            <h4>渐进式披露原则</h4>
+                            <p>1. 元数据常驻内存<br>2. 核心指令按需加载<br>3. 资源文件随用随取</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Process Section -->
+            <section id="process" class="section">
+                <div class="section-header">
+                    <h2>03 // 构建流程</h2>
+                    <div class="line"></div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">01</div>
+                        <div class="timeline-content">
+                            <h3>UNDERSTAND // 理解场景</h3>
+                            <p>基于真实对话案例。分析用户意图、触发条件和预期结果。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">02</div>
+                        <div class="timeline-content">
+                            <h3>PLAN // 规划资源</h3>
+                            <p>提取可重用组件。如果每次都需要写相同的代码，请将其做成 Script 或 Template。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">03</div>
+                        <div class="timeline-content">
+                            <h3>IMPLEMENT // 初始化与编写</h3>
+                            <p>编写 SKILL.md。使用祈使句。引用资源。保持客观。</p>
+                            <code>scripts/init_skill.py my-skill</code>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">04</div>
+                        <div class="timeline-content">
+                            <h3>PACKAGE // 打包发布</h3>
+                            <p>验证格式，打包分发。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Deploy Section -->
+            <section id="deploy" class="section">
+                <div class="section-header">
+                    <h2>04 // 立即上线</h2>
+                    <div class="line"></div>
+                </div>
+
+                <div class="deploy-options">
+                    <div class="deploy-card highlight">
+                        <div class="card-badge">RECOMMENDED</div>
+                        <h3>Netlify / Vercel</h3>
+                        <p>将当前文件夹拖入即可上线。</p>
+                        <ul class="check-list">
+                            <li>✅ 免费 HTTPS</li>
+                            <li>✅ 全球 CDN</li>
+                            <li>✅ 自动化构建</li>
+                        </ul>
+                        <div class="code-block">
+                            npx netlify deploy --prod
+                        </div>
+                    </div>
+
+                    <div class="deploy-card">
+                        <h3>GitHub Pages</h3>
+                        <p>推送到 GitHub 仓库。</p>
+                        <div class="code-block">
+                            git push origin main
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <div class="footer-content">
+                    <span>PROTOCOL_V1.0</span>
+                    <span>GENERATED_BY_OPENCODE</span>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script>
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.section, .timeline-item').forEach(el => {
+            el.classList.add('fade-in-section');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
